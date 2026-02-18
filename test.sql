@@ -1,1 +1,1 @@
-select top 1 1 from dummy;
+select top 1 1 from dummy; -- test comment
